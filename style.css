@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box; /*no expanding outside the box*/
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+html,
+body {
+  height: 100%; /*web browser friendly*/
+  margin: 0;
+}
+
+body {
+  background-color: #ffdb58;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.card {
+  background-color: white;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border: 1px solid black;
+  border-radius: 1rem;
+
+  box-shadow: 8px 8px black;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+.desc {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 0.5rem;
+  margin-top: 5px;
+}
+
+.thumbnail {
+  background-color: #ffdb58;
+  width: 100%;
+  aspect-ratio: 8/5;
+  border-radius: 0.5rem;
+
+  justify-self: flex-start;
+  align-self: center;
+
+  overflow: hidden;
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.desc time,
+.desc h2,
+.desc p {
+  word-wrap: break-word;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.desc h2:hover {
+  color: darkblue;
+  cursor: pointer;
+}
+
+.tag {
+  background-color: #ffdb58;
+  padding: 5px 10px;
+  font-weight: bold;
+  place-content: center;
+  cursor: pointer;
+  align-self: flex-start;
+}
+.tag:hover {
+  background-color: gold;
+}
+
+.profile {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.profile img {
+  width: 32px;
+  aspect-ratio: 1/1;
+  border-radius: 100%;
+}
+
+.profile a {
+  font-weight: bold;
+  cursor: pointer;
+}
+.profile a:hover {
+  color: grey;
+}
+
+.tag:focus-visible,
+a:focus-visible {
+  outline: 3px solid lightskyblue;
+  outline-offset: 2px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
